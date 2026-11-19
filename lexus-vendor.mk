@@ -722,7 +722,6 @@ PRODUCT_PACKAGES += \
     libdepthcomputation \
     libdigital-dimming \
     libdisp-aba \
-    libdisplayconfig.qti \
     libdisplayqos \
     libdisplayskuutils \
     libdpp_manager \
@@ -740,7 +739,6 @@ PRODUCT_PACKAGES += \
     libhdrdynamic \
     libhdrdynamicootf \
     libhdrvivid \
-    libhistogram \
     libhme \
     libhwconfigurationutil_vendor \
     libhwcsensor \
@@ -774,7 +772,6 @@ PRODUCT_PACKAGES += \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdcm-mode-parser \
-    libqdutils \
     libqll \
     libqll10 \
     libqllengine \
@@ -782,14 +779,10 @@ PRODUCT_PACKAGES += \
     libqseed3 \
     libqshcamera \
     librcmask \
-    libsdedrm \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmcore \
-    libsdmdal \
     libsdmextension \
-    libsdmutils \
     libsfeShiftExtrapolation \
     libsgutils2 \
     libsnapdragoncolor-manager \
@@ -974,7 +967,6 @@ PRODUCT_PACKAGES += \
     feature_enabler_client \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.display.composer-service \
     init.qti.graphics \
     ppd \
     qdcmss \
