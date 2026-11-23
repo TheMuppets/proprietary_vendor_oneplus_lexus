@@ -149,6 +149,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/lexus/proprietary/odm/etc/horae/horae_target.conf:$(TARGET_COPY_OUT_ODM)/etc/horae/horae_target.conf \
     vendor/oneplus/lexus/proprietary/odm/etc/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc \
     vendor/oneplus/lexus/proprietary/odm/etc/init/init.camera_rfi.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_rfi.rc \
+    vendor/oneplus/lexus/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc \
     vendor/oneplus/lexus/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
     vendor/oneplus/lexus/proprietary/odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc \
     vendor/oneplus/lexus/proprietary/odm/etc/media_cliffs_v0/video_system_specs.json:$(TARGET_COPY_OUT_ODM)/etc/media_cliffs_v0/video_system_specs.json \
@@ -253,6 +254,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/lexus/proprietary/odm/firmware/tp/24881/sys_touch_algo_feature_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/24881/sys_touch_algo_feature_config.xml \
     vendor/oneplus/lexus/proprietary/odm/firmware/tp/24881/sys_touch_function_feature_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/24881/sys_touch_function_feature_config.xml \
     vendor/oneplus/lexus/proprietary/odm/firmware/tp/24881/sys_touch_scene_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/tp/24881/sys_touch_scene_config.xml \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b00:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b00 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b01:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b01 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b02:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b02 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b03:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b03 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b04:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b04 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b05:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b05 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b06:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b06 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b07:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b07 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.b08:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.b08 \
+    vendor/oneplus/lexus/proprietary/odm/firmware/uff_face.mdt:$(TARGET_COPY_OUT_ODM)/firmware/uff_face.mdt \
     vendor/oneplus/lexus/proprietary/odm/firmware/uff_jv.b00:$(TARGET_COPY_OUT_ODM)/firmware/uff_jv.b00 \
     vendor/oneplus/lexus/proprietary/odm/firmware/uff_jv.b01:$(TARGET_COPY_OUT_ODM)/firmware/uff_jv.b01 \
     vendor/oneplus/lexus/proprietary/odm/firmware/uff_jv.b02:$(TARGET_COPY_OUT_ODM)/firmware/uff_jv.b02 \
@@ -278,6 +289,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/lexus/proprietary/odm/firmware/ufs/SKhynix-HN8T15DEHKX075.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T15DEHKX075.bin \
     vendor/oneplus/lexus/proprietary/odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh:$(TARGET_COPY_OUT_ODM)/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh \
     vendor/oneplus/lexus/proprietary/odm/firmware/ufs/ufs_version_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/ufs/ufs_version_config.xml \
+    vendor/oneplus/lexus/proprietary/odm/init.oplus.face.rc:$(TARGET_COPY_OUT_ODM)/init.oplus.face.rc \
     vendor/oneplus/lexus/proprietary/odm/lib64/camera/awb_parameter_default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_default.bin \
     vendor/oneplus/lexus/proprietary/odm/lib64/camera/awb_parameter_lexusfront.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_lexusfront.bin \
     vendor/oneplus/lexus/proprietary/odm/lib64/camera/awb_parameter_lexusmain.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_lexusmain.bin \
@@ -694,6 +706,7 @@ PRODUCT_PACKAGES += \
     libbacklight-calib \
     libbitmlengine \
     libbitmlenginev2 \
+    libcamera2ndk_vendor \
     libcamerapostproc \
     libcamxcommonutils \
     libcamxexternalformatutils \
@@ -918,6 +931,7 @@ PRODUCT_PACKAGES += \
     libsaveshaderbin \
     libsharebuffer \
     libsharebuffer_impl \
+    libstfaceunlockocl_uff \
     libstfd_mobile_api \
     libtensorflowlite_oplus \
     libtfa98xx \
@@ -959,6 +973,7 @@ PRODUCT_PACKAGES += \
     manifest_oplus_camera_rfi.xml \
     manifest_oplus_cammidasservice_aidl.xml \
     manifest_oplus_displaypanelfeature_aidl.xml \
+    manifest_oplus_face.xml \
     manifest_oplus_sendextcamcmd.xml \
     vintf_manifext_aidl_panelchaplin.xml \
     feature_enabler_client \
@@ -968,6 +983,7 @@ PRODUCT_PACKAGES += \
     ppd \
     qdcmss \
     cwb_utils_aidl \
+    vendor.oplus.hardware.biometrics.face@1.0-service_uff \
     vendor.oplus.hardware.cammidasservice-V1-service \
     vendor.oplus.hardware.displaypanelfeature-service
 
