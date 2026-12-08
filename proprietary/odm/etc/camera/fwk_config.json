@@ -278,6 +278,24 @@
         "app_disable_fb_activity": [
             "com.tencent.mm.plugin.recordvideo.activity.MMRecordUI"
         ],
+        "app_disable_fb_thirdparty_activity": [
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI00",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI01",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI02",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI03",
+            "com.tencent.mm.plugin.appbrand.ui.AppBrandUI04",
+            "com.tencent.mm.plugin.flash.FaceFlashUI",
+            "com.tencent.mm.plugin.flash.action.FaceFlashActionUI",
+            "com.tencent.cloud.huiyan.activities.MainAuthActivity"
+        ],
+        "app_enable_fb_activity": [
+            "com.tencent.mm.ui.LauncherUI",
+            "com.tencent.mm.plugin.voip.ui.VideoActivity",
+            "com.tencent.mm.plugin.profile.ui.ContactInfoUI",
+            "com.tencent.mm.plugin.multitalk.ui.MultiTalkMainUI",
+            "com.tencent.mm.ui.chatting.ChattingUI",
+            ""
+        ],
         "resolutionFilterForNotAddSizeAPI1": [
             "1608x720",
             "1600x800",
